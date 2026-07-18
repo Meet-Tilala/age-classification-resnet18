@@ -1,0 +1,11 @@
+torch>=2.0
+torchvision>=0.15
+numpy
+pillow
+
+# CLIP (used only as a reference model for pseudo-labeling / feature distillation)
+# installed from source:
+#   pip install git+https://github.com/openai/CLIP.git
+ftfy
+regex
+tqdm
